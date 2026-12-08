@@ -1,0 +1,29 @@
+# --- Data and results (downloaded and made by the pipeline) ---
+# networks/<network>/<station>/ (waveforms, RFs, ACs, models), 00_FIGURES, 00_TABLES;
+# keep only the station lists and the radar ice thickness
+networks/*
+!networks/*.csv
+results/
+logs/
+*.mseed
+*.npz
+*.pkl
+*.old
+*.partial.csv
+
+# --- Tutorial figures (its data and results go in networks/, above) ---
+tutorial/FIGURES/
+
+# --- Python / Jupyter ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# --- Editors / OS ---
+.vscode/
+.DS_Store
+*.swp
+
+# --- Slurm output ---
+slurm-*.out
+nohup.out
